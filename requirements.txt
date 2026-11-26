@@ -1,0 +1,19 @@
+# Core Desktop Application & UI
+PySide6>=6.6.0
+
+# Computer Vision & Hand Tracking
+opencv-python>=4.8.0
+mediapipe>=0.10.0
+
+# Numerical Processing & Machine Learning
+numpy>=1.24.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+joblib>=1.3.0
+
+# Offline Speech Synthesis & System Integrations
+pyttsx3>=2.90
+pywin32>=306
+
+# Asset & Image Handling
+pillow>=10.0.0
